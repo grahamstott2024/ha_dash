@@ -230,7 +230,6 @@ input_select:
 input_boolean:
   its_christmas:
     name: Enable_Christmas
-    initial: off
     icon: mdi:string-lights
 
   foyerlightlock_switch:

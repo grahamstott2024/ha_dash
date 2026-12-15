@@ -105,6 +105,15 @@ cards:
         entity: switch.office_wall_r
         name: Desk Wall (R)
         icon: mdi:power-socket-au
+        # NAS power — status only, must not be toggled from the GUI.
+        # Deliberately dimmed so it reads as inert.
+        tap_action:
+          action: none
+        hold_action:
+          action: none
+        styles:
+          card:
+            - opacity: 0.6
 
   - type: horizontal-stack
     cards:
@@ -153,3 +162,13 @@ cards:
   #         attribute_entity: sensor.plug_pink_2_power
   #     - type: custom:gap-card
   #       height: 30px
+
+  - type: custom:gap-card
+    height: 40px
+  - type: custom:decluttering-card
+    template: separator
+    variables:
+      - name: ""
+      - text_colour: var(--room-office)
+      - margin_top: "-5px"
+  - !include ../includes/printer_ink.yaml
